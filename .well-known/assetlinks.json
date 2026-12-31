@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.enzorcadini_create.twa",
+        "sha256_cert_fingerprints": ["BE:19:F2:BF:83:32:1F:C4:AE:EE:FD:E0:1F:81:AF:D8:31:3B:2C:72:20:5A:73:54:F9:0A:FE:2C:C2:9B:D2:68"]
+      }
+    }]
